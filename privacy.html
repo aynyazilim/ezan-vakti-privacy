@@ -229,6 +229,7 @@
         <thead><tr><th scope="col">Veri</th><th scope="col">Cihazdan çıkıyor mu?</th><th scope="col" class="hide-sm">Ne için, nereye?</th></tr></thead>
         <tbody>
           <tr><td>Yaklaşık konum (yaklaşık 1 km)</td><td><span class="pill info">Evet</span></td><td class="hide-sm">Namaz vakitlerini hesaplamak için Aladhan hizmetine (api.aladhan.com) gönderilir</td></tr>
+          <tr><td>Seçtiğiniz il ve ilçe</td><td><span class="pill info">Evet</span></td><td class="hide-sm">İlçenin Diyanet vakit tablosunu almak için yalnızca ilçe numarası ezanvakti.emushaf.net hizmetine gönderilir; eklediğiniz bölgeler cihazda saklanır</td></tr>
           <tr><td>Kesin konum</td><td><span class="pill">Hayır</span></td><td class="hide-sm">Kıble yönü cihazda hesaplanır</td></tr>
           <tr><td>Yer adı (ilçe, il)</td><td><span class="pill">Hayır</span></td><td class="hide-sm">Telefonun kendi konum hizmetiyle bulunur ve cihazda saklanır</td></tr>
           <tr><td>Namaz vakitleri</td><td><span class="pill">Hayır</span></td><td class="hide-sm">Bir aylık olarak cihazda saklanır (çevrimdışı çalışmak için)</td></tr>
@@ -257,6 +258,7 @@
   <section aria-labelledby="tr-third">
     <h2 id="tr-third">Üçüncü taraf hizmetler</h2>
     <p>Namaz vakitleri, Diyanet İşleri Başkanlığı hesaplama yöntemiyle <a href="https://aladhan.com">Aladhan</a> hizmetinden alınır. Bu istekte yalnızca yaklaşık koordinatlar ve istenen ay gönderilir; ad, hesap veya cihaz kimliği gönderilmez. Aladhan’ın bu istekleri nasıl işlediği kendi koşullarına tabidir.</p>
+    <p>İlçe vakit tabloları, Diyanet’in yayımladığı vakitleri aktaran <a href="https://ezanvakti.emushaf.net">ezanvakti.emushaf.net</a> hizmetinden alınır; bu istekte konum değil, yalnızca ilçe numarası bulunur.</p>
     <p>Yer adı, telefonun işletim sisteminin konum hizmetiyle (Android’de Google, iOS’ta Apple) bulunur.</p>
     <p>Uygulama analitik, reklam, çökme raporlama veya izleme hizmeti içermez.</p>
   </section>
@@ -266,7 +268,7 @@
     <p>Geliştirici olarak sizinle ilgili hiçbir veri saklamadığımız için silinecek bir hesap yoktur.</p>
     <div class="note">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
-      <div>Cihazdaki kayıtlı vakitleri ve yer adını silmek için telefon ayarlarından uygulamanın <strong>verilerini temizleyin</strong> ya da uygulamayı kaldırın.</div>
+      <div>Eklediğiniz bölgeleri Ayarlar’dan tek tek silebilirsiniz. Cihazdaki kayıtlı vakitleri ve yer adını silmek için telefon ayarlarından uygulamanın <strong>verilerini temizleyin</strong> ya da uygulamayı kaldırın.</div>
     </div>
   </section>
 
@@ -317,6 +319,7 @@
         <thead><tr><th scope="col">Data</th><th scope="col">Leaves the device?</th><th scope="col" class="hide-sm">What for, where to?</th></tr></thead>
         <tbody>
           <tr><td>Approximate location (about 1 km)</td><td><span class="pill info">Yes</span></td><td class="hide-sm">Sent to the Aladhan service (api.aladhan.com) to calculate prayer times</td></tr>
+          <tr><td>The district you use</td><td><span class="pill info">Yes</span></td><td class="hide-sm">Only the district number is sent to ezanvakti.emushaf.net to get Diyanet’s timetable for it; the places you add are kept on the device</td></tr>
           <tr><td>Exact location</td><td><span class="pill">No</span></td><td class="hide-sm">The qibla direction is calculated on the device</td></tr>
           <tr><td>Place name (district, province)</td><td><span class="pill">No</span></td><td class="hide-sm">Found by the phone’s own location service and kept on the device</td></tr>
           <tr><td>Prayer times</td><td><span class="pill">No</span></td><td class="hide-sm">Kept on the device for a month (to work offline)</td></tr>
@@ -345,6 +348,7 @@
   <section aria-labelledby="en-third">
     <h2 id="en-third">Third-party services</h2>
     <p>Prayer times are fetched from the <a href="https://aladhan.com">Aladhan</a> service using the method of the Presidency of Religious Affairs of Türkiye (Diyanet). Only approximate coordinates and the requested month are sent; no name, account or device ID. How Aladhan handles these requests is subject to its own terms.</p>
+    <p>District timetables come from <a href="https://ezanvakti.emushaf.net">ezanvakti.emushaf.net</a>, which relays the times Diyanet publishes; those requests contain only the district number, not your location.</p>
     <p>The place name is looked up with the phone operating system’s location service (Google on Android, Apple on iOS).</p>
     <p>The app contains no analytics, advertising, crash reporting or tracking services.</p>
   </section>
@@ -354,7 +358,7 @@
     <p>We do not store any data about you, so there is no account to delete.</p>
     <div class="note">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
-      <div>To remove the saved prayer times and place name from your device, <strong>clear the app’s data</strong> in your phone settings or uninstall the app.</div>
+      <div>You can delete the places you added one by one in Settings. To remove the saved prayer times and place name from your device, <strong>clear the app’s data</strong> in your phone settings or uninstall the app.</div>
     </div>
   </section>
 
