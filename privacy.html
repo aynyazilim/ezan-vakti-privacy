@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gizlilik Politikası · Privacy Policy · Muazzam: Ezan Vakti</title>
+<meta name="description" content="Muazzam: Ezan Vakti gizlilik politikası / privacy policy: konum yalnızca yaklaşık olarak, namaz vakitleri için kullanılır. Location is used only approximately, for prayer times.">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#020617" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f8fafc" media="(prefers-color-scheme: light)">
+<link rel="icon" type="image/png" href="icon.png">
+<script>
+  // Pick the language before first paint: ?lang= → saved choice → English.
+  (function () {
+    var q = new URLSearchParams(location.search).get('lang');
+    var saved = null;
+    try { saved = localStorage.getItem('lang'); } catch (e) {}
+    var lang = q === 'tr' || q === 'en' ? q : saved === 'tr' || saved === 'en' ? saved : 'en';
+    document.documentElement.lang = lang;
+  })();
+</script>
+<style>
+  :root {
+    --bg: #020617;
+    --surface: #0f172a;
+    --surface-2: #1e293b;
+    --text: #f8fafc;
+    --muted: #94a3b8;
+    --accent: #38bdf8;
+    --accent-tint: rgba(56, 189, 248, 0.12);
+    --line: rgba(248, 250, 252, 0.08);
+    --ok: #5ad08a;
+    --ok-tint: rgba(90, 208, 138, 0.12);
+    --radius: 16px;
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-2: #eef2f7;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #0369a1;
+      --accent-tint: rgba(3, 105, 161, 0.1);
+      --line: rgba(15, 23, 42, 0.1);
+      --ok: #2e7d32;
+      --ok-tint: rgba(46, 125, 50, 0.1);
+    }
+  }
+
+  /* Show only the content for the active language. */
+  html[lang="tr"] [data-lang="en"],
+  html[lang="en"] [data-lang="tr"] { display: none !important; }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+
+  header {
+    padding: 24px 0 32px;
+    background: radial-gradient(600px 240px at 50% -40px, var(--accent-tint), transparent 70%);
+  }
+  .topbar { display: flex; justify-content: flex-end; margin-bottom: 24px; }
+  .langs {
+    display: inline-flex; gap: 4px; padding: 4px;
+    background: var(--surface); border: 1px solid var(--line); border-radius: 999px;
+  }
+  .langs button {
+    font: inherit; font-size: 0.85rem; font-weight: 600;
+    color: var(--muted); background: transparent;
+    border: 0; border-radius: 999px; padding: 6px 14px; min-height: 32px; cursor: pointer;
+  }
+  .langs button[aria-pressed="true"] { color: var(--accent); background: var(--accent-tint); }
+
+  .brand { display: flex; align-items: center; gap: 16px; }
+  .brand img {
+    width: 64px; height: 64px; border-radius: 16px; flex: none;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+  }
+  .brand .app { font-weight: 700; font-size: 1.1rem; }
+  .brand .tag { color: var(--muted); font-size: 0.95rem; }
+  h1 {
+    font-size: clamp(1.9rem, 5vw, 2.6rem);
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    margin: 32px 0 8px;
+    text-wrap: balance;
+  }
+  .lede { color: var(--muted); font-size: 1.08rem; max-width: 60ch; margin: 0; }
+  .meta { color: var(--muted); font-size: 0.9rem; margin-top: 16px; }
+
+  .summary {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin: 8px 0 40px;
+    padding: 0;
+    list-style: none;
+  }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 18px;
+  }
+  .card .icon {
+    width: 36px; height: 36px; border-radius: 10px;
+    display: grid; place-items: center;
+    background: var(--accent-tint); color: var(--accent);
+    margin-bottom: 12px;
+  }
+  .card strong { display: block; font-size: 1rem; }
+  .card span { color: var(--muted); font-size: 0.9rem; line-height: 1.5; }
+
+  section { padding: 8px 0 24px; border-top: 1px solid var(--line); }
+  h2 { font-size: 1.25rem; letter-spacing: -0.01em; margin: 24px 0 8px; }
+  p { margin: 0 0 12px; max-width: 68ch; }
+
+  .table {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+    margin: 12px 0 8px;
+  }
+  table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+  th, td { text-align: left; padding: 12px 16px; vertical-align: top; }
+  th { font-size: 0.8rem; font-weight: 600; color: var(--muted); background: var(--surface-2); }
+  tr + tr td { border-top: 1px solid var(--line); }
+  .pill {
+    display: inline-flex; align-items: center;
+    font-size: 0.85rem; font-weight: 600;
+    padding: 2px 10px; border-radius: 999px;
+    color: var(--ok); background: var(--ok-tint);
+    white-space: nowrap;
+  }
+  .pill.info { color: var(--accent); background: var(--accent-tint); }
+  .note {
+    display: flex; gap: 12px; align-items: flex-start;
+    background: var(--accent-tint);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    margin: 12px 0;
+  }
+  .note svg { flex: none; margin-top: 3px; color: var(--accent); }
+  dl.contact { display: grid; grid-template-columns: max-content 1fr; gap: 4px 16px; margin: 8px 0 0; }
+  dl.contact dt { color: var(--muted); }
+  dl.contact dd { margin: 0; }
+
+  footer {
+    border-top: 1px solid var(--line);
+    padding: 24px 0 48px;
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+
+  @media (max-width: 640px) {
+    .summary { grid-template-columns: 1fr; }
+    th, td { padding: 10px 12px; }
+    .hide-sm { display: none; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="topbar">
+      <div class="langs" role="group" aria-label="Dil / Language">
+        <button type="button" data-set-lang="tr" lang="tr">Türkçe</button>
+        <button type="button" data-set-lang="en" lang="en">English</button>
+      </div>
+    </div>
+    <div class="brand">
+      <img src="icon.png" alt="" width="64" height="64">
+      <div>
+        <div class="app">Muazzam: Ezan Vakti</div>
+        <div class="tag" data-lang="tr">Namaz vakitleri ve kıble pusulası</div>
+        <div class="tag" data-lang="en">Prayer times and qibla compass</div>
+      </div>
+    </div>
+    <div data-lang="tr" lang="tr">
+      <h1>Gizlilik Politikası</h1>
+      <p class="lede">Konumunuz yalnızca namaz vakitlerini ve kıble yönünü göstermek için, mümkün olan en az hassasiyetle kullanılır. Hesap, reklam ve takip yoktur.</p>
+      <p class="meta">Son güncelleme: 29 Kasım 2026</p>
+    </div>
+    <div data-lang="en" lang="en">
+      <h1>Privacy Policy</h1>
+      <p class="lede">Your location is used only to show prayer times and the qibla direction, with as little precision as possible. No account, no ads, no tracking.</p>
+      <p class="meta">Last updated: November 29, 2026</p>
+    </div>
+  </div>
+</header>
+
+<!-- ───────────────────────── Türkçe ───────────────────────── -->
+<main class="wrap" data-lang="tr" lang="tr">
+  <ul class="summary" aria-label="Özet">
+    <li class="card">
+      <div class="icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></div>
+      <strong>Yaklaşık konum, yalnızca vakit için</strong>
+      <span>Konumunuz yaklaşık 1 km’ye yuvarlanıp yalnızca namaz vakitlerini almak için gönderilir.</span>
+    </li>
+    <li class="card">
+      <div class="icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></div>
+      <strong>Gerisi cihazda</strong>
+      <span>Kesin konum, kıble hesabı ve kayıtlı vakitler telefonunuzdan çıkmaz.</span>
+    </li>
+    <li class="card">
+      <div class="icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+      <strong>Hesap, reklam, analitik yok</strong>
+      <span>Kimlik, kullanım takibi veya reklam tanımlayıcısı kullanılmaz.</span>
+    </li>
+  </ul>
+
+  <section aria-labelledby="tr-data">
+    <h2 id="tr-data">Hangi veriler kullanılıyor?</h2>
+    <p>Muazzam: Ezan Vakti konumunuzu yalnızca namaz vakitlerini ve kıble yönünü gösterebilmek için kullanır. Geliştirici olarak hiçbir veriyi kendi sunucumuza almıyor ve saklamıyoruz.</p>
+    <div class="table">
+      <table>
+        <thead><tr><th scope="col">Veri</th><th scope="col">Cihazdan çıkıyor mu?</th><th scope="col" class="hide-sm">Ne için, nereye?</th></tr></thead>
+        <tbody>
+          <tr><td>Yaklaşık konum (yaklaşık 1 km)</td><td><span class="pill info">Evet</span></td><td class="hide-sm">Namaz vakitlerini hesaplamak için Aladhan hizmetine (api.aladhan.com) gönderilir</td></tr>
+          <tr><td>Kesin konum</td><td><span class="pill">Hayır</span></td><td class="hide-sm">Kıble yönü cihazda hesaplanır</td></tr>
+          <tr><td>Yer adı (ilçe, il)</td><td><span class="pill">Hayır</span></td><td class="hide-sm">Telefonun kendi konum hizmetiyle bulunur ve cihazda saklanır</td></tr>
+          <tr><td>Namaz vakitleri</td><td><span class="pill">Hayır</span></td><td class="hide-sm">Bir aylık olarak cihazda saklanır (çevrimdışı çalışmak için)</td></tr>
+          <tr><td>Kişiler, fotoğraflar, mikrofon, kamera</td><td><span class="pill">Hayır</span></td><td class="hide-sm">Kullanılmaz</td></tr>
+          <tr><td>Reklam ve cihaz tanımlayıcıları</td><td><span class="pill">Hayır</span></td><td class="hide-sm">Kullanılmaz</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section aria-labelledby="tr-perm">
+    <h2 id="tr-perm">Uygulama izinleri</h2>
+    <div class="table">
+      <table>
+        <thead><tr><th scope="col">İzin</th><th scope="col">Neden?</th></tr></thead>
+        <tbody>
+          <tr><td>Konum (yalnızca uygulama açıkken)</td><td>Bulunduğunuz yerin vakitlerini ve kıble yönünü hesaplamak için. Arka planda konum kullanılmaz.</td></tr>
+          <tr><td>İnternet</td><td>Vakitleri aylık olarak indirmek için.</td></tr>
+          <tr><td>Titreşim</td><td>Telefon kıbleye döndüğünde hafif dokunsal geri bildirim için.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Konum izni vermezseniz uygulama vakitleri gösteremez ve bunu açıklayan bir ekran gösterir; izni istediğiniz zaman telefon ayarlarından geri alabilirsiniz. Bildirim, mikrofon, kamera, kişiler veya depolama izni istenmez.</p>
+  </section>
+
+  <section aria-labelledby="tr-third">
+    <h2 id="tr-third">Üçüncü taraf hizmetler</h2>
+    <p>Namaz vakitleri, Diyanet İşleri Başkanlığı hesaplama yöntemiyle <a href="https://aladhan.com">Aladhan</a> hizmetinden alınır. Bu istekte yalnızca yaklaşık koordinatlar ve istenen ay gönderilir; ad, hesap veya cihaz kimliği gönderilmez. Aladhan’ın bu istekleri nasıl işlediği kendi koşullarına tabidir.</p>
+    <p>Yer adı, telefonun işletim sisteminin konum hizmetiyle (Android’de Google, iOS’ta Apple) bulunur.</p>
+    <p>Uygulama analitik, reklam, çökme raporlama veya izleme hizmeti içermez.</p>
+  </section>
+
+  <section aria-labelledby="tr-delete">
+    <h2 id="tr-delete">Verilerinizi silme</h2>
+    <p>Geliştirici olarak sizinle ilgili hiçbir veri saklamadığımız için silinecek bir hesap yoktur.</p>
+    <div class="note">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+      <div>Cihazdaki kayıtlı vakitleri ve yer adını silmek için telefon ayarlarından uygulamanın <strong>verilerini temizleyin</strong> ya da uygulamayı kaldırın.</div>
+    </div>
+  </section>
+
+  <section aria-labelledby="tr-kids">
+    <h2 id="tr-kids">Çocukların gizliliği</h2>
+    <p>Uygulama çocuklara yönelik değildir ve hiçbir yaş grubundan kişisel bilgi toplamaz.</p>
+  </section>
+
+  <section aria-labelledby="tr-changes">
+    <h2 id="tr-changes">Bu politikadaki değişiklikler</h2>
+    <p>Politika güncellendiğinde yeni sürüm bu sayfada yayınlanır ve yukarıdaki “Son güncelleme” tarihi değişir.</p>
+  </section>
+
+  <section aria-labelledby="tr-contact">
+    <h2 id="tr-contact">Geliştirici ve iletişim</h2>
+    <dl class="contact">
+      <dt>Geliştirici</dt><dd>Ayn Yazılım</dd>
+      <dt>E-posta</dt><dd><a href="mailto:aynyazilim@gmail.com">aynyazilim@gmail.com</a></dd>
+    </dl>
+  </section>
+</main>
+
+<!-- ───────────────────────── English ───────────────────────── -->
+<main class="wrap" data-lang="en" lang="en">
+  <ul class="summary" aria-label="Summary">
+    <li class="card">
+      <div class="icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></div>
+      <strong>Approximate location, only for prayer times</strong>
+      <span>Your location is rounded to about 1 km and sent only to fetch prayer times.</span>
+    </li>
+    <li class="card">
+      <div class="icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></div>
+      <strong>Everything else stays on your device</strong>
+      <span>Your exact location, the qibla calculation and saved times never leave your phone.</span>
+    </li>
+    <li class="card">
+      <div class="icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+      <strong>No account, ads or analytics</strong>
+      <span>No identity, usage tracking or advertising identifiers.</span>
+    </li>
+  </ul>
+
+  <section aria-labelledby="en-data">
+    <h2 id="en-data">What data is used?</h2>
+    <p>Muazzam: Ezan Vakti uses your location only to show prayer times and the qibla direction. As the developer, we do not receive or store any data on our own servers.</p>
+    <div class="table">
+      <table>
+        <thead><tr><th scope="col">Data</th><th scope="col">Leaves the device?</th><th scope="col" class="hide-sm">What for, where to?</th></tr></thead>
+        <tbody>
+          <tr><td>Approximate location (about 1 km)</td><td><span class="pill info">Yes</span></td><td class="hide-sm">Sent to the Aladhan service (api.aladhan.com) to calculate prayer times</td></tr>
+          <tr><td>Exact location</td><td><span class="pill">No</span></td><td class="hide-sm">The qibla direction is calculated on the device</td></tr>
+          <tr><td>Place name (district, province)</td><td><span class="pill">No</span></td><td class="hide-sm">Found by the phone’s own location service and kept on the device</td></tr>
+          <tr><td>Prayer times</td><td><span class="pill">No</span></td><td class="hide-sm">Kept on the device for a month (to work offline)</td></tr>
+          <tr><td>Contacts, photos, microphone, camera</td><td><span class="pill">No</span></td><td class="hide-sm">Not used</td></tr>
+          <tr><td>Advertising and device identifiers</td><td><span class="pill">No</span></td><td class="hide-sm">Not used</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section aria-labelledby="en-perm">
+    <h2 id="en-perm">App permissions</h2>
+    <div class="table">
+      <table>
+        <thead><tr><th scope="col">Permission</th><th scope="col">Why?</th></tr></thead>
+        <tbody>
+          <tr><td>Location (only while the app is in use)</td><td>To calculate prayer times and the qibla direction for where you are. Location is never used in the background.</td></tr>
+          <tr><td>Internet</td><td>To download prayer times a month at a time.</td></tr>
+          <tr><td>Vibration</td><td>For light haptic feedback when the phone faces the qibla.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Without location permission the app cannot show prayer times and explains this on screen; you can revoke the permission at any time in your phone settings. The app does not request notification, microphone, camera, contacts or storage access.</p>
+  </section>
+
+  <section aria-labelledby="en-third">
+    <h2 id="en-third">Third-party services</h2>
+    <p>Prayer times are fetched from the <a href="https://aladhan.com">Aladhan</a> service using the method of the Presidency of Religious Affairs of Türkiye (Diyanet). Only approximate coordinates and the requested month are sent; no name, account or device ID. How Aladhan handles these requests is subject to its own terms.</p>
+    <p>The place name is looked up with the phone operating system’s location service (Google on Android, Apple on iOS).</p>
+    <p>The app contains no analytics, advertising, crash reporting or tracking services.</p>
+  </section>
+
+  <section aria-labelledby="en-delete">
+    <h2 id="en-delete">Deleting your data</h2>
+    <p>We do not store any data about you, so there is no account to delete.</p>
+    <div class="note">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+      <div>To remove the saved prayer times and place name from your device, <strong>clear the app’s data</strong> in your phone settings or uninstall the app.</div>
+    </div>
+  </section>
+
+  <section aria-labelledby="en-kids">
+    <h2 id="en-kids">Children’s privacy</h2>
+    <p>The app is not directed at children and does not collect personal information from users of any age.</p>
+  </section>
+
+  <section aria-labelledby="en-changes">
+    <h2 id="en-changes">Changes to this policy</h2>
+    <p>When this policy is updated, the new version is published on this page and the “Last updated” date above changes.</p>
+  </section>
+
+  <section aria-labelledby="en-contact">
+    <h2 id="en-contact">Developer and contact</h2>
+    <dl class="contact">
+      <dt>Developer</dt><dd>Ayn Yazılım</dd>
+      <dt>Email</dt><dd><a href="mailto:aynyazilim@gmail.com">aynyazilim@gmail.com</a></dd>
+    </dl>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Ayn Yazılım · Muazzam: Ezan Vakti</div>
+</footer>
+
+<script>
+  (function () {
+    var buttons = document.querySelectorAll('[data-set-lang]');
+    function apply(lang) {
+      document.documentElement.lang = lang;
+      for (var i = 0; i < buttons.length; i++) {
+        buttons[i].setAttribute('aria-pressed', String(buttons[i].getAttribute('data-set-lang') === lang));
+      }
+    }
+    for (var i = 0; i < buttons.length; i++) {
+      buttons[i].addEventListener('click', function () {
+        var lang = this.getAttribute('data-set-lang');
+        try { localStorage.setItem('lang', lang); } catch (e) {}
+        var url = new URL(location.href);
+        url.searchParams.set('lang', lang);
+        history.replaceState(null, '', url);
+        apply(lang);
+      });
+    }
+    apply(document.documentElement.lang === 'tr' ? 'tr' : 'en');
+  })();
+</script>
+</body>
+</html>
